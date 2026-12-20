@@ -1,0 +1,9 @@
+{
+  "name": "FF AI World",
+  "short_name": "FF AI World",
+  "description": "An original gaming world project",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d1c",
+  "theme_color": "#080d1c"
+}

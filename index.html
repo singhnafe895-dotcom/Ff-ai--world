@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1c">
+  <title>FF AI World</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#07111d">
+  <title>FF AI World - 3D Lobby</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loading">LOADING FF AI WORLD...</div>
+
+  <div id="game-container"></div>
+
+  <header class="top-bar">
+    <div class="logo">FF <span>AI WORLD</span></div>
+    <div class="player-info">
+      <span>PLAYER</span>
+      <strong id="player-name">KARTIK</strong>
+    </div>
+  </header>
+
+  <section class="left-panel">
+    <div class="panel-title">GAME MODES</div>
+    <button class="mode active" data-mode="SOLO">SOLO</button>
+    <button class="mode" data-mode="DUO">DUO</button>
+    <button class="mode" data-mode="SQUAD">SQUAD</button>
+    <div class="selected-mode">
+      MODE: <strong id="mode-name">SOLO</strong>
+    </div>
+  </section>
+
+  <section class="bottom-panel">
+    <div class="character-label">
+      <span>CUSTOM CHARACTER</span>
+      <strong id="character-name">CYBER WARRIOR</strong>
+    </div>
+
+    <div class="custom-controls">
+      <label for="character-color">ARMOR COLOR</label>
+      <input type="color" id="character-color" value="#00c8ff">
+    </div>
+
+    <button id="play-button" class="play-button">
+      PLAY NOW
+    </button>
+  </section>
+
+  <div id="game-message" class="game-message">
+    LOBBY READY
+  </div>
+
+  <div class="mobile-controls">
+    <div class="movement">
+      <button id="forward">▲</button>
+      <div>
+        <button id="left">◀</button>
+        <button id="backward">▼</button>
+        <button id="right">▶</button>
+      </div>
+    </div>
+    <button id="rotate" class="rotate-button">ROTATE</button>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+
+  <div id="loading" class="loading-screen">
+    <div class="loader"></div>
+    <h2>FF AI WORLD</h2>
+    <p>Loading your world...</p>
+  </div>
+
+  <header class="topbar">
+    <div class="logo">FF <span>AI</span> WORLD</div>
+    <button id="themeBtn" class="small-btn">☀ Theme</button>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="tag">WELCOME TO YOUR WORLD</p>
+        <h1>PLAY YOUR<br><span>OWN GAME.</span></h1>
+        <p class="hero-text">
+          Explore your world, customize your character
+          and complete exciting missions.
+        </p>
+        <button id="playBtn" class="primary-btn">START GAME</button>
+      </div>
+      <div class="hero-art">
+        <div class="glow-circle">FF</div>
+        <div class="hero-label">YOUR WORLD<br>YOUR RULES</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>⭐</span>
+        <p>Level</p>
+        <h2 id="levelValue">1</h2>
+      </div>
+      <div class="stat-card">
+        <span>💎</span>
+        <p>Crystals</p>
+        <h2 id="crystalValue">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>🏆</span>
+        <p>Missions</p>
+        <h2 id="missionValue">0</h2>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <p class="tag">YOUR EXPERIENCE</p>
+          <h2>Game Center</h2>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">🎮</div>
+          <h3>Play Game</h3>
+          <p>Enter your game world.</p>
+          <button class="secondary-btn" id="gameBtn">Open Game</button>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🧑</div>
+          <h3>Character</h3>
+          <p>Customize your player.</p>
+          <button class="secondary-btn" id="characterBtn">My Character</button>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Missions</h3>
+          <p>Complete daily challenges.</p>
+          <button class="secondary-btn" id="missionsBtn">View Missions</button>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Assistant</h3>
+          <p>Ask your game assistant.</p>
+          <button class="secondary-btn" id="aiBtn">Open AI</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="gamePanel" class="section content-panel hidden">
+      <h2>🎮 Game Zone</h2>
+      <div class="game-preview">
+        <div class="game-sky">FF AI WORLD</div>
+        <div class="game-ground">
+          <div class="game-player">🧑‍🚀</div>
+          <p>Your adventure starts here!</p>
+        </div>
+      </div>
+      <p class="muted">This is a starter preview. The interactive 3D world comes in the Three.js package.</p>
+      <button class="secondary-btn close-panel">Close</button>
+    </section>
+
+    <section id="characterPanel" class="section content-panel hidden">
+      <h2>🧑 My Character</h2>
+      <div class="character-preview">
+        <div id="characterAvatar">🧑‍🚀</div>
+        <h3 id="characterName">Player One</h3>
+      </div>
+      <label for="nameInput">Player name</label>
+      <input id="nameInput" type="text" maxlength="18" placeholder="Enter player name">
+      <button id="saveCharacterBtn" class="primary-btn">Save Character</button>
+      <button class="secondary-btn close-panel">Close</button>
+    </section>
+
+    <section id="missionsPanel" class="section content-panel hidden">
+      <h2>🎯 Missions</h2>
+      <div class="mission-row">
+        <span>Explore the game dashboard</span>
+        <button id="completeMissionBtn" class="secondary-btn">Complete</button>
+      </div>
+      <p id="missionStatus" class="muted">Reward: 10 crystals</p>
+      <button class="secondary-btn close-panel">Close</button>
+    </section>
+
+    <section id="aiPanel" class="section content-panel hidden">
+      <h2>🤖 FF AI Assistant</h2>
+      <div id="chatMessages" class="chat-messages">
+        <p class="bot-message">Hello! I am your FF AI World assistant. How can I help?</p>
+      </div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" type="text" maxlength="250" placeholder="Type your message..." required>
+        <button class="primary-btn" type="submit">Send</button>
+      </form>
+      <p class="muted">This is a local demo assistant, not a connected online AI model.</p>
+      <button class="secondary-btn close-panel">Close</button>
+    </section>
+
+    <section class="section bottom-section">
+      <h2>Game Settings</h2>
+      <p>Language: <strong id="languageValue">English</strong></p>
+      <button id="languageBtn" class="secondary-btn">Change Language</button>
+      <button id="helpBtn" class="secondary-btn">Help</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 FF AI World | Original Game Project</p>
+  </footer>
+
+  <div id="messageBox" class="message-box" role="status"></div>
+
+  <script src="config.js"></script>
+  <script src="loading.js"></script>
+  <script src="error.js"></script>
+  <script src="theme.js"></script>
+  <script src="language.js"></script>
+  <script src="help.js"></script>
+  <script src="app.js"></script>
+  <script src="startup.js"></script>
+  <section id="gamePanel" class="section content-panel hidden">
+  <h2>🎮 FF AI World - 3D Game</h2>
+
+  <div class="game-info">
+    <span>💎 Crystals: <strong id="crystalScore">0</strong></span>
+    <span>Explore the world!</span>
+  </div>
+
+  <div id="gameScene" class="game-scene"></div>
+
+  
+
+  <p class="muted">
+    Collect the glowing crystals. Use the buttons or keyboard arrows.
+  </p>
+
+  <button id="stopGameBtn" class="secondary-btn">Stop Game</button>
+  <button class="secondary-btn close-panel">Close</button>
+</section><script type="module" src="game3d.js"></script>
+ <script src="profile.js"></script>
+<script src="inventory.js"></script>
+<script src="rewards.js"></script>
+<script src="missions.js"></script>
+<script src="customization.js"></script>
+<script src="settings.js"></script>
+<script src="statistics.js"></script>
+<script src="achievements.js"></script>
+<script src="daily.js"></script>
+<script src="backup.js"></script>
+</body>
+</html>
